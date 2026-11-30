@@ -417,7 +417,6 @@ PRODUCT_COPY_FILES += \
     vendor/lge/timelm/proprietary/vendor/etc/sensors/registry/config/sm8250_ak991x_0_rev_c.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/registry/config/sm8250_ak991x_0_rev_c.json \
     vendor/lge/timelm/proprietary/vendor/etc/sensors/registry/config/sm8250_apds9169_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/registry/config/sm8250_apds9169_0.json \
     vendor/lge/timelm/proprietary/vendor/etc/sensors/registry/config/sm8250_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/registry/config/sm8250_default_sensors.json \
-    vendor/lge/timelm/proprietary/vendor/etc/sensors/registry/config/sm8250_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/registry/config/sm8250_dynamic_sensors.json \
     vendor/lge/timelm/proprietary/vendor/etc/sensors/registry/config/sm8250_icm4x6xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/registry/config/sm8250_icm4x6xx_0.json \
     vendor/lge/timelm/proprietary/vendor/etc/sensors/registry/config/sm8250_irq.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/registry/config/sm8250_irq.json \
     vendor/lge/timelm/proprietary/vendor/etc/sensors/registry/config/sm8250_power_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/registry/config/sm8250_power_0.json \
